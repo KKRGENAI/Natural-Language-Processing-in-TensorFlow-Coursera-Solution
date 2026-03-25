@@ -1,0 +1,50 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─── Virtual Environments ─────────────────────────────────────────────────────
+venv/
+env/
+nlp_env/
+.venv/
+ENV/
+
+# ─── Jupyter Notebook Checkpoints ────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── TensorFlow / Keras Model Saves ──────────────────────────────────────────
+*.h5
+*.keras
+saved_model/
+
+# ─── Dataset Files (too large for GitHub) ────────────────────────────────────
+datasets/*.csv
+datasets/*.txt
+!datasets/download_datasets.py
+
+# ─── Generated Output Files ──────────────────────────────────────────────────
+outputs/*.png
+outputs/*.txt
+
+# ─── IDE Files ───────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── OS Files ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Misc ─────────────────────────────────────────────────────────────────────
+*.log
+tmp/
+temp/

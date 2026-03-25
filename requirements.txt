@@ -1,0 +1,31 @@
+# ============================================================
+# NLP in TensorFlow — Coursera Solution
+# Requirements File
+# Prepared by KKR Gen AI Innovations (https://kkrgenaiinnovations.com/)
+# ============================================================
+
+# Core Deep Learning Framework
+tensorflow>=2.10.0
+
+# Numerical Computing
+numpy>=1.21.0
+
+# Data Manipulation
+pandas>=1.3.0
+
+# Data Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# File Downloads
+requests>=2.26.0
+
+# Machine Learning Utilities
+scikit-learn>=0.24.0
+
+# Progress Bars (optional but helpful)
+tqdm>=4.62.0
+
+# Jupyter Notebook Support (optional)
+jupyter>=1.0.0
+ipykernel>=6.0.0
